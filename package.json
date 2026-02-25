@@ -1,6 +1,6 @@
 {
   "name": "tinky-link",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Terminal-safe OSC 8 Link component for Tinky applications",
   "keywords": [
     "react",
